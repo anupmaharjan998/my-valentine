@@ -234,7 +234,6 @@ export default function ValentineQuiz({ onComplete }: QuizProps) {
             </div>
         )
     }
-  // @ts-ignore
 
     return (
     <div className="min-h-screen flex items-center justify-center px-4 bg-gradient-to-br from-pink-50 via-white to-rose-50 dark:from-rose-950 dark:via-slate-900 dark:to-red-950">
@@ -263,7 +262,6 @@ export default function ValentineQuiz({ onComplete }: QuizProps) {
           {/* Multiple Choice Questions */}
           {currentQ.type === 'multiple' && 'answers' in currentQ && (
             <div className="grid grid-cols-1 gap-4">
-                // @ts-ignore
               {currentQ.answers.map((answer, idx) => (
                 <button
                   key={idx}
